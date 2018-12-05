@@ -1,8 +1,8 @@
 ![logo_almis](images/logo_almis.png)
 # **Almis Web Engine**
 
-* **[AWE V4.0.0 documentation](https://github.com/limkinZero/test/wiki/awe-4.0.0/readme.md)**
-* **[AWE V4.0.1 documentation](https://github.com/limkinZero/test/wiki/awe-4.0.1/readme.md)**
+* **[AWE V4.0.0 documentation](https://github.com/limkinZero/test/blob/awe-4.0.0/readme.md)**
+* **[AWE V4.0.1 documentation](https://github.com/limkinZero/test/blob/awe-4.0.1/readme.md)**
 * **[Guía de desarrollo con AWE 4.0 y Spring](Guia-de-desarrollo-con-AWE-4.0-y-Spring)**
 
 ## Table of Contents
